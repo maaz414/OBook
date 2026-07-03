@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@theme {
+  --breakpoint-tablet: 777px;
+  --breakpoint-desktop: 1111px;
+}
